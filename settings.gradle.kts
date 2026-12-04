@@ -1,4 +1,4 @@
 rootProject.name = "Naked-Eye-SDK"
 
 // Libraries
-include("lib")
+include("ni3d")

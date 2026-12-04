@@ -1,5 +1,6 @@
 plugins {
     `cpp-library`
+    `cpp-unit-test`
 }
 
 library {
